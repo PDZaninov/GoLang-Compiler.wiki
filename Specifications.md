@@ -9,14 +9,22 @@
     > **const**    if    **range**    type  
     > **continue**    for    import    return    var
 * ## Integer Literals 
-    >  42 0600 0xBadFace
+    >  42 0600 0xBadFace  
+    
     Integers in hexadecimal are not supported
 * ## Floating-point Literals  
     > 72.40 2.71828 1.e+0
+
     Decimal numbers are supported but exponent values are not supported
 * ## Imaginary Literals
     > 0i 0.i 2.71828i
+
     Not supported
 * ## Rune Literals  
-    > 'a' '\t' '\''
+    > 'a' '\t' '\\''
+
     Not supported
+* ## String Literals
+    > "Hello, world!\n"  
+
+    Strings can be encoded in UTF-8 format and escaped
