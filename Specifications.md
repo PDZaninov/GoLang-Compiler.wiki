@@ -39,8 +39,8 @@
     String types are supported, but chars as a basic literal is not implemented
 * ## Array Types
 
-Struct:
-    Empty struct
+Struct:  
+    Empty struct  
     Struct selectors
     Struct method receivers
 
@@ -74,7 +74,7 @@ Variables:
         Object/struct pointers
             object pointers retreived from a selector call
         Array of pointers
-Functions:
+* ## Functions:
     Method receivers - Functions for structs, signature will point to which struct
     Function Literals/Closure
     Recursion
