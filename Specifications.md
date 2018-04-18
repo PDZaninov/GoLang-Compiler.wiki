@@ -53,7 +53,7 @@
     Panic  
     Make  
     Range  
-        - for loop with range  
+      ---- for loop with range  
 * ## Variables:  
     Type checking  
     Const variables  
