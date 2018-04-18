@@ -28,3 +28,13 @@
     > "Hello, world!\n"  
 
     Strings can be encoded in UTF-8 format and escaped
+#Types
+    * ## Method Sets
+    Interfaces are not supported but method receivers on a struct type will be implemented.
+* ## Boolean Types
+    True and false identifiers are supported and can be assigned
+* ## Numeric Types
+    Supported numeric types: int, float32, float64
+* ## String Types
+    String types are supported, but chars as a basic literal is not implemented
+* ## Array Types
