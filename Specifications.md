@@ -40,51 +40,51 @@
 * ## Array Types
 * ## Parser Goal
 * ## Struct:  
-    Empty struct  
-    Struct selectors
-    Struct method receivers
+    Empty struct   
+    Struct selectors  
+    Struct method receivers  
 
 * ## Keywords:
-    Defer  
-    Labels  
-* ## Builtins:
-    Append
+    Defer    
+    Labels   
+* ## Builtins:  
+    Append  
     Assert  
-    Panic
-    Make
-    Range
-        - for loop with range
-* ## Variables:
-    Type checking
-    Const variables
-    Blank variables
-    Global variables
-    handle bit types
-    char basiclit
-    Assign multiple variables from a multiple return function
-    Variables can be assigned Nil types
-    Arrays:
-        Pointer Type
-        2D Arrays
-    Maps:
-        Map type declaration
-    Slices:
-        2D slices
-    Pointers:
-        Object/struct pointers
-            object pointers retreived from a selector call
-        Array of pointers
-* ## Functions:
-    Method receivers - Functions for structs, signature will point to which struct
-    Function Literals/Closure
-    Recursion
-    Returns:
-        Blank returns
-        Naked returns
-        Multiple type returns
-        Return pointers leaving them on heap
-    Parameters:
-        Primitive and nonPrimitive type parameters
-        Variadic Parameters
+    Panic  
+    Make  
+    Range  
+        - for loop with range  
+* ## Variables:  
+    Type checking  
+    Const variables  
+    Blank variables  
+    Global variables  
+    handle bit types  
+    char basiclit  
+    Assign multiple variables from a multiple return function  
+    Variables can be assigned Nil types  
+    Arrays:  
+        Pointer Type  
+        2D Arrays  
+    Maps:  
+        Map type declaration  
+    Slices:  
+        2D slices  
+    Pointers:  
+        Object/struct pointers  
+            object pointers retreived from a selector call  
+        Array of pointers  
+* ## Functions:  
+    Method receivers - Functions for structs, signature will point to which struct  
+    Function Literals/Closure  
+    Recursion  
+    Returns:  
+        Blank returns  
+        Naked returns  
+        Multiple type returns  
+        Return pointers leaving them on heap  
+    Parameters:    
+        Primitive and nonPrimitive type parameters  
+        Variadic Parameters  
 
 
