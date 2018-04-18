@@ -79,7 +79,6 @@
     Function Literals/Closure  
     Recursion  
     Returns:  
-        ----Blank returns  
         ----Naked returns  
         ----Multiple type returns  
         ----Return pointers leaving them on heap  
