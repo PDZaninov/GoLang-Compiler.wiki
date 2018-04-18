@@ -64,27 +64,27 @@
     Assign multiple variables from a multiple return function  
     Variables can be assigned Nil types  
     Arrays:  
-        Pointer Type  
-        2D Arrays  
+        ----Pointer Type  
+        ----2D Arrays  
     Maps:  
-        Map type declaration  
+        ----Map type declaration  
     Slices:  
-        2D slices  
+        ----2D slices  
     Pointers:  
-        Object/struct pointers  
-            object pointers retreived from a selector call  
-        Array of pointers  
+        ----Object/struct pointers  
+            ----object pointers retreived from a selector call  
+        ----Array of pointers  
 * ## Functions:  
     Method receivers - Functions for structs, signature will point to which struct  
     Function Literals/Closure  
     Recursion  
     Returns:  
-        Blank returns  
-        Naked returns  
-        Multiple type returns  
-        Return pointers leaving them on heap  
+        ----Blank returns  
+        ----Naked returns  
+        ----Multiple type returns  
+        ----Return pointers leaving them on heap  
     Parameters:    
-        Primitive and nonPrimitive type parameters  
-        Variadic Parameters  
+        ----Primitive and nonPrimitive type parameters  
+        ----Variadic Parameters  
 
 
