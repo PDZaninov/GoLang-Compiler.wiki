@@ -29,7 +29,7 @@
 
     Strings can be encoded in UTF-8 format and escaped
 #Types
-    * ## Method Sets
+* ## Method Sets
     Interfaces are not supported but method receivers on a struct type will be implemented.
 * ## Boolean Types
     True and false identifiers are supported and can be assigned
