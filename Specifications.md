@@ -38,23 +38,23 @@
 * ## String Types
     String types are supported, but chars as a basic literal is not implemented
 * ## Array Types
-
-Struct:  
+* ## Parser Goal
+* ## Struct:  
     Empty struct  
     Struct selectors
     Struct method receivers
 
-Keywords:
-    Defer
-    Labels
-Builtins:
+* ## Keywords:
+    Defer  
+    Labels  
+* ## Builtins:
     Append
-    Assert
+    Assert  
     Panic
     Make
     Range
         - for loop with range
-Variables:
+* ## Variables:
     Type checking
     Const variables
     Blank variables
